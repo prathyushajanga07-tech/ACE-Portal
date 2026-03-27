@@ -1,5 +1,20 @@
+# Eclipse metadata
+.metadata
+bin/
+tmp/
+*.tmp
+*.bak
+*.swp
+*~.nib
+local.properties
+.settings/
+.loadpath
+.recommenders
 
-/build/
-/.settings/
-/.classpath
-/.project
+# Eclipse project files
+.project
+.classpath
+
+# Build folders
+build/
+target/
